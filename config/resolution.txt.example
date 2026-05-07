@@ -1,0 +1,47 @@
+# =============================================================================
+# resolution.txt.example — Pi 3 Display Resolution Config
+# Location on device: /boot/resolution.txt
+# =============================================================================
+#
+# USAGE:
+#   1. Copy this file to the SD card's /boot/ partition as resolution.txt
+#   2. Uncomment ONE resolution line below
+#   3. Save and reboot the Pi
+#
+# Default if this file is missing: 1280x720
+#
+# =============================================================================
+
+# --- Common TV / Monitor Resolutions ---
+
+# 720p HD (default)
+1280x720
+
+# 1080p Full HD (recommended for most modern TVs)
+# 1920x1080
+
+# 4K UHD (Pi 3 cannot output 4K — do not use)
+# 3840x2160
+
+# --- Older / Special Displays ---
+
+# SVGA
+# 800x600
+
+# XGA
+# 1024x768
+
+# WXGA
+# 1280x800
+
+# SXGA
+# 1280x1024
+
+# HD+
+# 1600x900
+
+# =============================================================================
+# NOTE: The Pi 3 does not support hardware video decoding.
+# Higher resolutions increase software rendering load and may cause lag.
+# 1280x720 or 1920x1080 are the most stable choices.
+# =============================================================================
